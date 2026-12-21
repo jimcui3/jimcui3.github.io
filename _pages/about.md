@@ -15,7 +15,15 @@ I received my Master's degree in the [Master of Science in Artificial Intelligen
 
 ==============================
 # News
+1. Dec 15, 2026 - Our paper “[Beyond Reconstruction Loss: Cross-Window Consensus Selection for Neural SERS Analyte-Spectrum Recovery](https://doi.org/10.1021/acs.analchem.6c06728)” was published in *Analytical Chemistry*.
+
+1. Dec 14, 2026 - Our paper “[Transfer Learning for SERS-Based Virus Classification with Extremely Limited Target-Domain Training Spectra](https://doi.org/10.1021/acs.analchem.6c03596)” was published in *Analytical Chemistry*.
+
+1. Dec 3, 2026 - Our review “[Physical origins of temporal and spatial intensity fluctuations in surface-enhanced Raman scattering](https://doi.org/10.1063/5.0363100)” was published online in *Chemical Physics Reviews*.
+
 1. <strong>Aug 21, 2026 - Our group hosted the [Spectroscopy Data and AI Workshop: Toward Integrated Research Infrastructure](https://www.zhao-nano-lab.com/workshop) and presented two posters at the University of Georgia Center for Continuing Education & Hotel. Please see my posters on <a href="https://jimcui3.github.io/files/BSA_Superspectra_Poster_36x56.pdf">protein quantification</a> and <a href="https://jimcui3.github.io/files/Chengshuo_Poster_36x48.pdf">multi-component demixing</a>.</strong>
+
+1. May 29, 2026 - Our conference paper “[AI-driven spectral decomposition for Raman and SERS signals in complex backgrounds](https://doi.org/10.1117/12.3100437)” was published in the SPIE proceedings *Optical Sensing and Detection IX*.
 
 1. Apr 6, 2026 - Our paper "<a href="https://pubs.acs.org/doi/10.1021/acs.analchem.5c07799">Comprehensive Open-Source Ecosystem for Raman and SERS Spectroscopy: Introducing SpectraGuru</a>" is now published! I contributed to the algorithms listed in the platform and served as second author.
 
