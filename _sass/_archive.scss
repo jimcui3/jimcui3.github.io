@@ -133,14 +133,14 @@
   font-size: $type-size-6;
 }
 
-.research-entry__title--numbered {
-  display: flex;
+.research-entry__main--numbered {
+  display: grid;
+  grid-template-columns: 1.35em minmax(0, 1fr);
   align-items: baseline;
-  gap: 0.5em;
+  column-gap: 0.35em;
 }
 
 .research-entry__number {
-  flex: 0 0 1.7em;
   color: $dark-gray;
   font-size: 0.83em;
   font-weight: normal;
@@ -159,6 +159,7 @@
 .research-entry--publication {
   @include breakpoint($medium) {
     align-items: center;
+    gap: 0.9em;
   }
 }
 
