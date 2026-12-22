@@ -10,8 +10,8 @@
     </p>
   </div>
   {% if logo %}
-    <a class="research-entry__logo" href="{{ logo.url | escape }}" aria-label="{{ logo.name | escape }} website">
-      <img class="research-entry__logo-image" src="{{ logo.image | relative_url }}" alt="" loading="lazy" decoding="async">
-    </a>
+    <span class="research-entry__logo">
+      <img class="research-entry__logo-image" src="{{ logo.image | relative_url }}" alt="{{ logo.name | escape }}" loading="lazy" decoding="async">
+    </span>
   {% endif %}
 </article>
