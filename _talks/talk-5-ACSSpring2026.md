@@ -4,6 +4,8 @@ collection: talks
 type: "Oral Presentation, Session Presider"
 permalink: /talks/talk-5-ACSSpring2026
 venue: "Advances in Spectroscopy: Advances in Spectroscopic Detection, ANYL: Division of Analytical Chemistry, ACS Spring 2026"
+event: "ACS Spring 2026"
+logo: acs
 date: 2026-03-25
 location: "Atlanta, Georgia"
 ---

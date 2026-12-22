@@ -53,6 +53,18 @@ layout: default
       {% endunless %}
 
       <section class="page__content" itemprop="text">
+        {% if page.toc.image %}
+          {% assign figure_source = page.toc.source.url | default: page.paperurl %}
+          {% assign figure_source_name = page.toc.source.name | default: 'the published article' %}
+          <figure class="publication-abstract" id="graphical-abstract">
+            <a href="{{ page.toc.image | relative_url }}">
+              <img src="{{ page.toc.image | relative_url }}" alt="{{ page.toc.alt | escape }}" loading="lazy" decoding="async">
+            </a>
+            <figcaption>
+              {{ page.toc.label | default: 'Graphical abstract' | escape }}{% if figure_source %} from <a href="{{ figure_source | escape }}">{{ figure_source_name | escape }}</a>{% endif %}{% if page.toc.license_url %} · <a href="{{ page.toc.license_url | escape }}">{{ page.toc.license | escape }}</a>{% endif %}
+            </figcaption>
+          </figure>
+        {% endif %}
         {{ content }}
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>

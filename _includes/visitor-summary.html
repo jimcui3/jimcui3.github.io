@@ -1,0 +1,21 @@
+{% assign traffic = site.analytics.goatcounter %}
+{% if traffic.show_total or traffic.show_map %}
+  <section class="visitor-summary" id="site-traffic" aria-labelledby="site-traffic-title" data-summary-url="{{ traffic.summary_url | escape }}" hidden>
+    <h2 id="site-traffic-title">Site traffic</h2>
+    {% if traffic.show_total %}
+      <p class="visitor-summary__total" data-visit-total hidden><strong></strong> site visits</p>
+    {% endif %}
+    {% if traffic.show_map %}
+      <div data-visit-map="{{ '/assets/data/visitor-world.json' | relative_url }}" hidden>
+        <h3>Visits by country or region</h3>
+        <p class="visitor-summary__period">Last 30 complete days (UTC)</p>
+        <svg class="visitor-summary__map" role="img" aria-label="World map showing approximate visit counts by country or region"></svg>
+        <details>
+          <summary>Country and region counts</summary>
+          <ul></ul>
+        </details>
+      </div>
+    {% endif %}
+  </section>
+  <script src="{{ '/assets/js/visitor-summary.js' | relative_url }}" defer></script>
+{% endif %}

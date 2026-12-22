@@ -107,6 +107,35 @@
   }
 }
 
+.visitor-summary {
+  margin: 2em 0;
+
+  h3 {
+    margin-bottom: 0.25em;
+  }
+}
+
+.visitor-summary__total strong {
+  font-size: $type-size-4;
+}
+
+.visitor-summary__period {
+  color: $dark-gray;
+  font-size: $type-size-6;
+}
+
+.visitor-summary__map {
+  display: block;
+  width: 100%;
+  max-width: 36rem;
+  height: auto;
+  margin: 0.75em 0;
+}
+
+.visitor-summary summary {
+  cursor: pointer;
+}
+
 .page__hero {
   position: relative;
   margin-bottom: 2em;

@@ -73,7 +73,12 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               : "goatcounter"
+  goatcounter:
+    code: "jimcui3" # Public site code, before .goatcounter.com. Leave empty to disable collection.
+    show_total: false # Publish site-wide visits.
+    show_map: false # Publish country/region aggregates for the last 30 days.
+    summary_url: https://raw.githubusercontent.com/jimcui3/jimcui3.github.io/traffic-summary/visitor-summary.json
   google:
     tracking_id          :
 

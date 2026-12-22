@@ -1,0 +1,16 @@
+uga:
+  image: /images/talks/uga.png
+  name: University of Georgia
+  url: https://brand.uga.edu/visual-identity/logos/
+acs:
+  image: /images/talks/acs.svg
+  name: American Chemical Society
+  url: https://www.acs.org/pressroom/newsreleases/2026/january/press-registration-opens-for-acs-spring-2026.html
+facss:
+  image: /images/talks/facss.png
+  name: FACSS
+  url: https://www.scixconference.org/scix-past
+iocn:
+  image: /images/talks/iocn-2025-mark.png
+  name: IOCN 2025
+  url: https://sciforum.net/event/IOCN2025
